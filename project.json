@@ -1,0 +1,19 @@
+{
+    "projectName": "agama-basic",
+    "description": "agama basic",
+    "type": "community",
+    "author": "kdhttps",
+    "version": "1.0.0",
+    "authorWebsite": "https://github.com/kdhttps/ads-dev",
+    "githubUri": "https://github.com/kdhttps/ads-dev",
+    "license": "Apache 2",
+    "lastUpdated": "1798537774050",
+    "tags": [
+        "openid-connect",
+        "jans"
+    ],
+    "noDirectLaunch": [],
+    "configs": {
+        "co.basic": {}
+    }
+}
